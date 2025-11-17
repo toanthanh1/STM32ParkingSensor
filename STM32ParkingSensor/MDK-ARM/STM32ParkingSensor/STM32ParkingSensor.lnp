@@ -1,0 +1,23 @@
+--cpu=Cortex-M4.fp.sp
+"stm32parkingsensor\startup_stm32f407xx.o"
+"stm32parkingsensor\main.o"
+"stm32parkingsensor\stm32f4xx_it.o"
+"stm32parkingsensor\stm32f4xx_hal_msp.o"
+"stm32parkingsensor\stm32f4xx_hal_rcc.o"
+"stm32parkingsensor\stm32f4xx_hal_rcc_ex.o"
+"stm32parkingsensor\stm32f4xx_hal_flash.o"
+"stm32parkingsensor\stm32f4xx_hal_flash_ex.o"
+"stm32parkingsensor\stm32f4xx_hal_flash_ramfunc.o"
+"stm32parkingsensor\stm32f4xx_hal_gpio.o"
+"stm32parkingsensor\stm32f4xx_hal_dma_ex.o"
+"stm32parkingsensor\stm32f4xx_hal_dma.o"
+"stm32parkingsensor\stm32f4xx_hal_pwr.o"
+"stm32parkingsensor\stm32f4xx_hal_pwr_ex.o"
+"stm32parkingsensor\stm32f4xx_hal_cortex.o"
+"stm32parkingsensor\stm32f4xx_hal.o"
+"stm32parkingsensor\stm32f4xx_hal_exti.o"
+"stm32parkingsensor\system_stm32f4xx.o"
+--strict --scatter "STM32ParkingSensor\STM32ParkingSensor.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "STM32ParkingSensor.map" -o STM32ParkingSensor\STM32ParkingSensor.axf
